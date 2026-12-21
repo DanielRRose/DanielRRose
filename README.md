@@ -22,15 +22,6 @@ I am building a practical SOC environment using virtualized infrastructure and o
 - **Kali Linux:** Security testing and controlled attack simulation.
 - **Windows Server:** Active Directory and Windows domain infrastructure.
 
-### Practical SOC Investigations
-
-- Configured Windows Wazuh agents to forward endpoint telemetry to a centralized Wazuh manager.
-- Integrated Microsoft Sysmon event collection with Wazuh.
-- Validated Sysmon Event ID 1 process-creation telemetry in the Wazuh Threat Hunting dashboard.
-- Investigated Rundll32 execution using process command lines, parent-child relationships, user context, and executable hashes.
-- Verified executable integrity using PowerShell Authenticode signatures and SHA-256 hashing.
-- Correlated endpoint activity with Windows scheduled task configuration to distinguish expected system behavior from potentially suspicious execution.
-- Practiced documenting investigation evidence, findings, and dispositions.
 
 ## 🛠️ Technical Skills
 
