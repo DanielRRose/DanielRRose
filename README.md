@@ -73,9 +73,7 @@ I continue to develop practical skills through cybersecurity challenges, defensi
 
 ## 🔗 Find Me Online
 
-- **GitHub:** [DanielRRose](https://github.com/DanielRRose)
 - **TryHackMe:** [DanielR1928](https://tryhackme.com/p/DanielR1928)
-- **TryHackMe Write-ups:** [Cybersecurity Lab Write-ups](https://github.com/DanielRRose/TryHackMeRooms)
 - **Certifications:** [Credly Profile](https://www.credly.com/users/daniel-rose.7672b2c0)
 
 ---
